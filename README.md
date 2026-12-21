@@ -41,8 +41,9 @@ And, here are the respective links or them.
 5. https://shorturl.at/TRKkF
 6. https://shorturl.at/FAyh9
 7. https://shorturl.at/HJUoU 
+8. Multimeter https://amzn.in/d/0hgZsXOt
 
-The total cost for the components is USD $5.42, and the price of the PCB with the case will be $29.80 totalling $35.22 without shipping! The PCB manufacturing price will differ from sites.
+The total cost for the components is USD $5.42, and the price of the PCB with the case will be $29.80 totalling $36.22 without shipping! The PCB manufacturing price will differ from sites.
 
 
 **The Build Guide**
