@@ -57,3 +57,5 @@ The total cost for the components is USD $5.42, and the price of the PCB with th
 8. Afterwards, as all the components are soldered to the PCB, check it by plugging a USB-C cord to the input port and test the other ports for output with the help of other cables.
 9. Lastly, place the pcb on the bottom half of the case, and then just insert the top part onto it, press gently till you hear a snap.
 26. Finally, you are done with your USB Hub.
+
+The link for accessing the 3d file is: https://a360.co/4Dim67N
